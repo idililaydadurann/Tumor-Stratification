@@ -1,0 +1,104 @@
+{
+  "runs": [
+    {
+      "reducers": {
+        "tsne": {
+          "n_components": [
+            2
+          ],
+          "perplexity": [
+            2,
+            5,
+            15,
+            40,
+            60
+          ],
+          "early_exaggeration": [
+            6.0,
+            12.0,
+            20.0,
+            30.0
+          ],
+          "learning_rate": "auto",
+          "max_iter": 5000,
+          "n_iter_without_progress": 50,
+          "random_state": 123,
+          "method": "exact",
+          "init": [
+            "pca",
+            "random"
+          ]
+        },
+        "umap": {
+          "n_neighbors": [
+            5,
+            30,
+            50,
+            100,
+            200,
+            300
+          ],
+          "init": [
+            "pca",
+            "tswspectral"
+          ],
+          "min_dist": [
+            0.1,
+            0.2,
+            0.4,
+            0.6,
+            0.9
+          ],
+          "local_connectivity": [
+            1,
+            5,
+            10,
+            15,
+            30
+          ],
+          "random_state": 123
+        }
+      },
+      "clusterers": {
+        "affinity_propagation": {
+          "damping": {
+            "kind": "arange",
+            "start": 0.5,
+            "stop": 1.0,
+            "step": 0.1
+          },
+          "max_iter": 10000,
+          "convergence_iter": 60,
+          "random_state": 42
+        },
+        "hdbscan": {
+          "min_cluster_size": {
+            "kind": "arange",
+            "start": 2,
+            "stop": 35,
+            "step": 7
+          },
+          "min_samples": {
+            "kind": "arange",
+            "start": 2,
+            "stop": 50,
+            "step": 8
+          },
+          "alpha": {
+            "kind": "arange",
+            "start": 0.2,
+            "stop": 10.0,
+            "step": 1
+          },
+          "cluster_selection_epsilon": {
+            "kind": "arange",
+            "start": 0.0,
+            "stop": 30.0,
+            "step": 6
+          },
+          "prediction_data": "True"
+        }
+      }
+    }
+  ]
+}
