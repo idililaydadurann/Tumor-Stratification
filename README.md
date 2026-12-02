@@ -36,6 +36,7 @@ The filtered data mutation file 'protein_filtered_data_mutations_mucount.txt' is
 ## Pipeline
 
 | Step | Command | Main output |
+| --- | --- | --- |
 | 1 | `bash Preprocess/filter_mut.sh` | `Preprocess/protein_filtered_data_mutations_mucount.txt` |
 | 2 | `Preprocess/preprocess_hippie.ipynb` | `data/hippie.graphml` |
 | 3 | `sbatch Permutation-based_RWR/run_rwr.sh` | `results/rwr/tumor_networks/` |
@@ -159,4 +160,4 @@ The drug tables contain approved drugs (OpenTargets) filtered for blood–brain 
 
 ## Citation
 
-If you use this code, please cite the paper above. 
+If you use this code, please cite Duran, I. I., Hatipoglu, L., & Tuncbag, N. (2026). Graph-Level Embedding of Tumor-Specific Networks Groups Mutationally Diverse Tumors. bioRxiv [Preprint].
